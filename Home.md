@@ -1,2 +1,2 @@
-Welcome to the **dubbo** wiki!
+Welcome to the *dubbo* wiki!
 
